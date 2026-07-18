@@ -1,3 +1,7 @@
+// DisplayToggle - v1.0.0
+// Screen ON/OFF via SurfaceControl.setDisplayPowerMode
+// https://github.com/yourname/DisplayToggleExtreme
+
 import android.os.Build;
 import android.os.IBinder;
 import java.lang.reflect.Method;

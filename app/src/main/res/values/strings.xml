@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DisplayToggle Extreme</string>
+
+    <string name="status_ready">Shizuku Ready</string>
+    <string name="status_not_ready">Shizuku Not Ready</string>
+    <string name="instruction_ready">Use Tasker to trigger screen on/off. Test buttons below.</string>
+    <string name="instruction_setup">Install Shizuku app, start it (root/ADB), then grant permission here.</string>
+    <string name="grant_shizuku">Grant Shizuku Permission</string>
+    <string name="test_toggle">Test Toggle</string>
+    <string name="screen_off">Screen OFF</string>
+    <string name="screen_on">Screen ON</string>
+    <string name="screen_off_ok">Screen OFF command sent</string>
+    <string name="screen_on_ok">Screen ON command sent</string>
+    <string name="toggle_failed">Toggle failed</string>
+    <string name="shizuku_not_running">Shizuku not running</string>
+    <string name="shizuku_not_running_title">Shizuku Not Running</string>
+    <string name="shizuku_not_running_msg">Please start Shizuku first (requires root or ADB).</string>
+    <string name="how_to_use">How to Use</string>
+    <string name="how_to_use_detail">1. Install Shizuku &amp; authorize\n2. Open this app &amp; grant Shizuku permission\n3. In Tasker, add Action → Plugin → DisplayToggle Extreme\n4. Choose mode (ON/OFF), optionally enter whitelist display IDs\n5. Set up a profile/timer/notification to trigger it</string>
+
+    <string name="edit_title">Configure Display Toggle</string>
+    <string name="edit_subtitle">Choose screen ON/OFF mode. Optionally skip certain display IDs (foldable/dual-screen support).</string>
+    <string name="mode_label">Mode</string>
+    <string name="whitelist_label">Whitelist (optional)</string>
+    <string name="whitelist_hint">Display IDs to skip, comma-separated</string>
+    <string name="whitelist_hint_empty">All displays will be toggled</string>
+    <string name="whitelist_examples">Examples:\n• Empty = toggle ALL displays\n• 0 = skip display 0 (keep main screen on)\n• 0,2 = skip displays 0 and 2\n• 1 = skip display 1 (e.g. Z Flip cover screen)\nTip: main display is usually 0, cover screen is usually 1.</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+</resources>

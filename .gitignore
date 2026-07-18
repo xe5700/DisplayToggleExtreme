@@ -1,0 +1,35 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.gradle/
+local.properties
+
+# Android
+build/
+app/build/
+*.apk
+*.aab
+*.dex
+*.class
+*.jar
+!libs/*.jar
+
+# Gradle wrapper (keep jar, ignore locks)
+gradle/wrapper/gradle-wrapper.properties
+!gradle/wrapper/gradle-wrapper.jar
+
+# Misc
+*.log
+*.keystore
+*.lock
+
+# Reasonix auto-generated metadata
+.reasonix/
+reasonix.toml
+
+# Lint baseline
+app/lint-baseline.xml
